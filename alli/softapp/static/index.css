@@ -1,0 +1,98 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff8ed;
+    color: #333;
+}
+
+header {
+    background-color: #493323;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #29221d;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 12px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #e99b42;
+    color: #222;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+h2 {
+    color: #a65320;
+    font-style: italic;
+}
+
+.menu-grid, .team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    font-style: italic;
+    color: #8b4513;
+}
+
+.card img {
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+footer {
+    background-color: #29221d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.contact-container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact-container h2 {
+    text-align: center;
+    color: #a65320;
+}
+
+.contact-container p {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.contact-container b {
+    color: #8b4513;
+}
