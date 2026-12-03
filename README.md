@@ -276,6 +276,7 @@ Publish the website in the given URL.
 </html>
 '''
 ## OUTPUT:
+
 ![alt text](<Screenshot 2026-12-03 110158.png>)
 ![alt text](<Screenshot 2026-12-03 110215.png>)
 ![alt text](<Screenshot 2026-12-03 110229.png>)
